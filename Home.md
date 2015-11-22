@@ -1,0 +1,1 @@
+Projeto Java EE Web para um sistema de controle pessoal do conteúdo e de empréstimos de bibliotecas.
